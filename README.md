@@ -1,202 +1,223 @@
 <div align="center">
-  
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=200&section=header&text=Jithendra%20V%20Anand&fontSize=50&fontColor=58a6ff&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20Engineer%20%7C%20AI%20Systems%20Architect%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=55&descColor=8b949e" width="100%"/>
+
+<!-- Animated Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=220&section=header&text=Jithendra%20V%20Anand&fontSize=52&fontColor=c9d1d9&animation=fadeIn&fontAlignY=32&desc=Cybersecurity%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Full-Stack%20Engineering&descSize=18&descAlignY=52&descColor=8b949e" width="100%"/>
 
 <!-- Typing Animation -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=80&lines=Building+AI-Powered+Systems+%F0%9F%94%AE" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=550&height=70&lines=%F0%9F%94%90+Breaking+systems+to+build+them+stronger;%F0%9F%A7%A0+Engineering+AI+that+solves+real+problems" alt="Typing SVG" /></a>
+
+<br/>
 
 <!-- Social Badges -->
-<p>
-  <a href="https://www.linkedin.com/in/jithu2006/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=JithuMon10&style=for-the-badge&color=blueviolet&labelColor=0d1117&label=Profile+Views" alt="Profile Views"/>
-</p>
+<a href="https://www.linkedin.com/in/jithu2006/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+<a href="https://github.com/JithuMon10"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>&nbsp;
+<img src="https://komarev.com/ghpvc/?username=JithuMon10&style=for-the-badge&color=6e40c9&label=VISITORS" alt="Profile Views"/>
 
 </div>
 
----
+<br/>
 
-## 🧬 About Me
+## `> whoami`
 
-```yaml
-name: Jithendra V Anand
-role: Cybersecurity Engineer undergraduate
-education: BTech Cybersecurity
-location: India 🇮🇳
-focus:
-  - AI-Powered Systems with Real Human Signals
-  - Security-Aware & Privacy-First Architecture
-  - Full-Stack Applications with Clean Design
-  - Developer Tools with Context Authority
-currently_building: Production-grade AI systems and security tools
+```
+┌──────────────────────────────────────────────────────────────────┐
+│                                                                  │
+│   Jithendra V Anand                                              │
+│   ──────────────────                                             │
+│   B.Tech Cybersecurity @ IHRD College of Engineering (KTU)       │
+│   Kerala, India 🇮🇳                                               │
+│                                                                  │
+│   I build things at the intersection of security, intelligence,  │
+│   and engineering — from AI-powered diagnostic tools to CTF      │
+│   platforms, smart vehicles to GIS digital twins.                │
+│                                                                  │
+│   Currently: Shipping production systems, not just prototypes.   │
+│                                                                  │
+└──────────────────────────────────────────────────────────────────┘
 ```
 
-<br>
+<br/>
 
-## 🚀 Featured Projects
+## ⚡ Tech Arsenal
+
+<div align="center">
+
+#### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+#### Frameworks & Tools
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+#### Security & Platforms
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+
+</div>
+
+<br/>
+
+## 🏗️ Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🧠 ADHARA
-**AI-Powered Learning Friction Detector**
-> Early-warning system using behavioral signals to identify learning difficulties
+**AI-Driven Holistic Assessment for Developmental Recognition & Assistance**
 
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/ADHARA-AI-Powered-Learning-Friction)
+Early-warning system that uses behavioral signals to identify learning difficulties in children — built with real human data, not synthetic benchmarks.
 
-</td>
-<td width="50%">
-
-### ⚡ TITAN Forge IDE
-**Local-First AI Development Environment**
-> AI-powered IDE with strict context authority and secure execution
-
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/TITAN-Forge-IDE)
+[![View](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/ADHARA-AI-Powered-Learning-Friction)
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🗣️ FluentFlow
-**Real-Time Speech Analysis Platform**
-> AI-driven speech fluency analyzer with instant feedback
+### 🛡️ BL4CKOUT CTF
+**Cybersecurity Capture The Flag Platform**
 
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/FluentFlow--AI-Powered-Speech-Analyser)
+Full-featured CTF platform with real-time scoring, challenge management, and team-based competition — deployed live on Vercel.
 
-</td>
-<td width="50%">
+`TypeScript` · ⭐ 2 · [Live →](https://bl4ckout-ctf.vercel.app)
 
-### ✈️ Velora
-**Multi-Modal Travel Assistant**
-> AI-powered travel planning with real-time data integration
-
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/Velora-AI-Powered-Multi-Modal-Travel-Assistant)
+[![View](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/BL4CKOUT-CTF)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏥 DocAtHome
-**Telemedicine Platform**
-> Complete telemedicine solution with WebRTC video consultations
+### 🗺️ OptiSpace GIS Digital Twin
+**Real-Time Parking Enforcement & Spatial Optimization**
 
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/DocAtHome)
+Centralized dashboard with Leaflet.js for high-precision asset management and carbon footprint tracking. PHP/MySQL powered.
 
-</td>
-<td width="50%">
+`HTML` · ⭐ 7 · 🍴 2
 
-### 🔍 TITAN Web Analyser
-**Security Analysis Tool**
-> Comprehensive web security scanner and vulnerability detector
-
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/TITAN-Web-Analyser)
+[![View](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/OptiSpace-GIS-Digital-Twin)
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏙️ OptiSpace GIS
-**Digital Twin Platform**
-> GIS-based digital twin for urban space optimization
+### 🚗 Smart Auto-Braking Vehicle
+**IoT + Embedded Systems**
 
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/OptiSpace-GIS-Digital-Twin)
+Bluetooth-controlled 4WD vehicle with ultrasonic obstacle detection, automatic braking, and programmable LED effects — powered by STM32.
 
-</td>
-<td width="50%">
+`Python` · `STM32` · `Hardware`
 
-### 🎭 EmotiSense
-**AI Face Emotion Analyser**
-> Real-time facial emotion detection and analysis system
-
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/EmotiSense-AI-Powered-Face-Analyser)
+[![View](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/Smart-Obstacle-Detection-Auto-Braking-Vehicle)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏫 CampusFlow
-**Smart Campus Management**
-> Integrated campus management and automation system
+### 📱 HelloAnime
+**Clean Anime Streaming Android App**
 
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/CampusFlow)
+Native Android app built with Kotlin — minimal, performant, and beautifully designed.
 
-</td>
-<td width="50%">
+`Kotlin` · ⭐ 11
 
-### 📢 AI Smart City Assistant
-**Complaint Management System**
-> AI-powered smart city complaint routing and resolution
-
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/AI-Smart-City-Complaint-Assistant)
+[![View](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/HelloAnime)
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎬 MovieMonk AI
-**Intelligent Movie Recommendations**
-> AI-driven movie discovery and recommendation engine
+### 🍗 JFC Self-Ordering System
+**Restaurant Digital Ordering Platform**
 
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/Moviemonk-AI)
+Self-service ordering with sticky category tabs, floating cart, checkout modals, and a real-time employee dashboard.
 
-</td>
-<td width="50%">
+`HTML` · `PHP` · ⭐ 10
 
-### 🔬 TremorScope
-**Medical Tremor Analysis**
-> AI-based tremor detection and analysis for medical diagnostics
-
-[![View Project](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/TremorScope)
+[![View](https://img.shields.io/badge/View_Project-161b22?style=for-the-badge&logo=github)](https://github.com/JithuMon10/JFC-Self-Ordering-System)
 
 </td>
 </tr>
 </table>
 
-<br>
+<details>
+<summary><b>🔍 More Projects</b></summary>
+<br/>
 
-## 🛠️ Tech Arsenal
+| Project | Description | Tech |
+|---------|------------|------|
+| [**ParkMitra**](https://github.com/jaysjosethomas-maker/parkmitra) | Smart parking reservation & navigation system | Full-Stack |
+| [**DocAtHome**](https://github.com/JithuMon10) | Digital healthcare — connecting users with home medical care | Web |
+| [**TITAN Chatbot**](https://github.com/JithuMon10/TITAN-Chatbot-UN) | AI-powered conversational assistant | Python |
+| [**Thorappan Kochunni**](https://github.com/JithuMon10/Thorappan-Kochunni) | TypeScript project deployed on Vercel | TypeScript |
+| [**Eduvia**](https://github.com/JithuMon10/eduvia) | Campus utilities platform for students & faculty | Web |
+
+</details>
+
+<br/>
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-### Languages & Frameworks
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,php,kotlin,java,html,css&theme=dark" />
-</p>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JithuMon10&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff&count_private=true" alt="GitHub Stats"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JithuMon10&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top Languages"/>
 
-### Backend & Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,mysql,postgres,firebase,mongodb&theme=dark" />
-</p>
+<br/><br/>
 
-### Frontend & Mobile
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,electron&theme=dark" />
-</p>
-
-### DevOps & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,linux,vscode,figma&theme=dark" />
-</p>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=JithuMon10&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak"/>
 
 </div>
+
+<br/>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=JithuMon10&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies"/>
+
+</div>
+
+<br/>
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JithuMon10&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9&area=true&area_color=1a1b27&hide_border=true" alt="Activity Graph" width="100%"/>
+
+</div>
+
+<br/>
 
 ---
 
 <div align="center">
-  
-### 💬 Let's Build Something Amazing Together
 
-<p>
-  <a href="https://github.com/JithuMon10"><img src="https://img.shields.io/badge/GitHub-@JithuMon10-181717?style=flat-square&logo=github" /></a>
-  <a href="https://www.linkedin.com/in/jithendra-v-anand/"><img src="https://img.shields.io/badge/LinkedIn-Jithendra%20V%20Anand-0A66C2?style=flat-square&logo=linkedin" /></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=100&section=footer" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=100&section=footer" width="100%"/>
+<br/>
+
+**Building systems that matter — one commit at a time.**
+
+<sub>If you like what you see, drop a ⭐ on a repo — it fuels the grind.</sub>
 
 </div>

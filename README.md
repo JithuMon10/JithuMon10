@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Jithendra V Anand — Cybersecurity, AI Systems &amp; Full-Stack Engineering" />
+<img src="./assets/hero.svg" width="100%" alt="JithuMon10 — Cybersecurity, AI Systems &amp; Full-Stack Engineering" />
 
 </div>
 

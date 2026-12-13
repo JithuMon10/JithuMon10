@@ -31,7 +31,7 @@
   </defs>
 
   <style>
-    .title { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 36px; fill: #f8fafc; letter-spacing: 3px; }
+    .title { font-family: 'SF Mono', Consolas, 'Segoe UI', system-ui, monospace; font-weight: 800; font-size: 28px; fill: #f8fafc; letter-spacing: 5px; }
     .sub { font-family: 'SF Mono', Consolas, 'Courier New', monospace; font-size: 12.5px; fill: #94a3b8; letter-spacing: 2.2px; }
     .meta { font-family: 'SF Mono', Consolas, 'Courier New', monospace; font-size: 10.5px; fill: #76b900; letter-spacing: 1.5px; }
     .hud { font-family: 'SF Mono', Consolas, 'Courier New', monospace; font-size: 9.5px; fill: #475569; letter-spacing: 1px; }
@@ -116,7 +116,7 @@
     <text x="852" y="27.5" text-anchor="end" class="hud">KERALA, IN · KTU CYBERSEC</text>
 
     <!-- Center Identity Typography -->
-    <text x="440" y="114" text-anchor="middle" class="title">JITHENDRA V ANAND</text>
+    <text x="440" y="110" text-anchor="middle" class="title">ROOT // KERNEL</text>
     <rect x="275" y="127" width="330" height="1.5" fill="url(#nvidiaGlow)"/>
     <text x="440" y="150" text-anchor="middle" class="sub">CYBERSECURITY · AI SYSTEMS · FULL-STACK</text>
     <text x="440" y="176" text-anchor="middle" class="meta" opacity="0.85">[ BREAKING SYSTEMS TO BUILD THEM STRONGER ]</text>

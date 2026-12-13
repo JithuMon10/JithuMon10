@@ -1,22 +1,20 @@
 <div align="center">
 
-# Jithendra V Anand
-
-**Cybersecurity · AI Systems · Embedded & Full-Stack Engineering**
-
-<sub>B.Tech Cybersecurity · IHRD College of Engineering (KTU) · Kerala, India</sub>
+<img src="./assets/hero.svg" width="100%" alt="Jithendra V Anand — Cybersecurity, AI Systems &amp; Full-Stack Engineering" />
 
 </div>
 
----
+<br/>
 
 ### About
 
 > *Breaking systems to understand how they fail — engineering software, security tooling, and hardware that actually ship.*
 
-I work across the full stack from **bare-metal microcontrollers** and **network/application security** to **AI-driven tooling** and **production web & mobile apps**.
+I work across the stack from **bare-metal microcontrollers** and **network/application security** to **AI-driven tooling** and **production web & mobile apps**.
 
----
+<div align="center">
+<img src="./assets/pulse-divider.svg" width="100%" alt="" />
+</div>
 
 ### Core Focus
 
@@ -26,7 +24,9 @@ I work across the full stack from **bare-metal microcontrollers** and **network/
 | **Software & Web** | Full-Stack Web Apps · REST APIs · Native Android · Real-Time Dashboards |
 | **Hardware & AI** | STM32 / ESP32 Firmware · IoT Systems · Machine Learning Pipelines |
 
----
+<div align="center">
+<img src="./assets/pulse-divider.svg" width="100%" alt="" />
+</div>
 
 ### Tech Stack
 
@@ -37,9 +37,11 @@ I work across the full stack from **bare-metal microcontrollers** and **network/
 | **Data & Cloud** | `MySQL` `MongoDB` `Firebase` `Docker` `Vercel` |
 | **Security & Hardware** | `Kali Linux` `Linux` `STM32` `ESP32` `Git` `Figma` |
 
----
+<br/>
 
 <div align="center">
+
+<img src="./assets/pulse-divider.svg" width="100%" alt="" />
 
 <sub>⚡ <a href="https://github.com/JithuMon10">@JithuMon10</a></sub>
 

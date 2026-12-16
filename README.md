@@ -77,6 +77,6 @@ I'm **Jithendra V Anand** (`@JithuMon10`), a BTech Cybersecurity student working
 
 <img src="./assets/pulse-divider.svg" width="100%" alt="" />
 
-<sub>⚡ <a href="https://github.com/JithuMon10">@JithuMon10</a> · Building secure systems, AI tooling &amp; embedded hardware</sub>
+<sub>⚡ <a href="https://github.com/JithuMon10">GitHub (@JithuMon10)</a> · <a href="https://www.linkedin.com/in/jithu2006/">LinkedIn</a> · Building secure systems, AI tooling &amp; embedded hardware</sub>
 
 </div>
